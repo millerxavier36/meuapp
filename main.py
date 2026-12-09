@@ -1,0 +1,1 @@
+﻿from kivy.app import App`nfrom kivy.uix.label import Label`nclass SomNoPontoApp(App):`n    def build(self):`n        return Label(text="Som No Ponto - Miller")`nSomNoPontoApp().run()

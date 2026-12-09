@@ -1,2 +1,2 @@
-# meuapp
-quero criar meu app novo e acessível.
+# somnoponto
+projeto de um app acessível aos deficiente visuais.
